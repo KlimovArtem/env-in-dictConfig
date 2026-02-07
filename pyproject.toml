@@ -61,4 +61,3 @@ known-third-party = ["*venv/lib/python*/site-packages"]
 cache_dir = "~/.cache/pytest"
 pythonpath = ["tests"]
 consider_namespace_packages = "True"
-
