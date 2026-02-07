@@ -20,3 +20,4 @@ class MyDictConfigurator(DictConfigurator):
 
 if __name__ == "__main__":
     logging.config.dictConfigClass = MyDictConfigurator
+    print("\033[92mPatched")
